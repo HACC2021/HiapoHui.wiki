@@ -12,7 +12,7 @@ Platform Encryption gives the data a whole new layer of security while preservin
 ## Secure Identity and Access Management
 
 ### Registration/Email Confirmation
-By having potential website visitors register and confirm a valid email, we can assign those visitors special permissions and visibility standards to better communicate in relation to cases in progress and track previous inquiries and conversations.
+By having potential website visitors register and confirm a valid email, we can assign those visitors special permissions and visibility standards to better communicate the status of cases in progress and to track previous inquiries and conversation histories.
 
 ### Profile/User Access
 Permissions and Permission sets can be assigned to groups, users, and/or specific profiles within an organization. Proper management of user access gives users precise windows in which to create, edit, read, and delete data at all levels, including the field, object, and file organizational level.
